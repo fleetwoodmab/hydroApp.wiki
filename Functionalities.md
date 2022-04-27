@@ -6,6 +6,11 @@
 
 the addDrink() function takes 4 values: the size of the glass (= amount) you've drank, the type of liquid, and time and date of intake. To confirm the state of the new entry, there is an isAdded value and if/else method that alerts the user of its state.
 
+Example on how to fill it:
+![image](https://user-images.githubusercontent.com/73135677/165552669-33552960-e5c4-4b59-8400-46420b6a497b.png)
+
+
+
 # listing
 ![image](https://user-images.githubusercontent.com/73135677/165551532-8e91b5a5-40bc-4f3b-be9b-5f0927ddf8e9.png)
 ![image](https://user-images.githubusercontent.com/73135677/165551571-ef5e460d-efd2-4e65-acb6-5bd12a6ad955.png)
@@ -24,6 +29,8 @@ the updateDrink() function list all the existing drink entries. It takes 4 value
 To confirm the state of the new entry, there is an if/else method that alerts the user of its state.
 
 # deleting
+![image](https://user-images.githubusercontent.com/73135677/165552593-5808e899-7d78-4371-ad59-0cab219d6f0e.png)
+
 deleteDrink() list all the existing entries. to delete an entry, choose the entry index you wish to delete. an if/else method informs you of the state of deletion.
 
 # saving and loading 
